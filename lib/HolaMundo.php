@@ -1,4 +1,5 @@
 <?php
+// Clase que saluda a la persona indicada
 class HolaMundo
 {
     private $nombre;
